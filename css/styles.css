@@ -1,0 +1,54 @@
+.page {
+	margin: 0;
+	color: #000;
+	font-family: Helvetica, Arial, sans-serif;
+	line-height: 1.2;
+}
+
+.artwork {
+	position: fixed;
+	inset: clamp(1rem, 3vw, 2rem);
+	pointer-events: none;
+}
+
+.artwork img {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	object-fit: contain;
+}
+
+.artwork-happy,
+.page:has(.projects a:is(:hover, :focus-visible)) .artwork-sad {
+	visibility: hidden;
+}
+
+.page:has(.projects a:is(:hover, :focus-visible)) .artwork-happy {
+	visibility: visible;
+}
+
+.content {
+	position: relative;
+	padding: 0.25rem;
+	font-size: 1rem;
+	text-align: left;
+}
+
+.heading {
+	margin-bottom: 1.5rem;
+	line-height: 1;
+	letter-spacing: 0.8px;
+}
+
+.heading h1 {
+	letter-spacing: -0.01em;
+}
+
+.projects a {
+	text-decoration: none;
+}
+
+.projects a:is(:hover, :focus-visible) {
+	text-decoration: underline #ffff00;
+}
